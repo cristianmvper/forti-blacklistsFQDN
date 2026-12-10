@@ -589,3 +589,5 @@ cock.li
 doubao.com
 zijieapi.com
 zjurl.cn
+kaquanhao.oss-cn-hongkong.aliyuncs.com
+aliyuncs.com
